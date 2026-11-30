@@ -16,7 +16,7 @@ fi
 pip install --upgrade pip
 pip install build
 nvm use
-yarn install
+# yarn install
 export PNPM_HOME=$(realpath ..)/pnpm
 pnpm install
 node_modules/.bin/gulp setup-and-fetch-nightly-translations
